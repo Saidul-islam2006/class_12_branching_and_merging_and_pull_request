@@ -9,3 +9,9 @@ In card section keep
 1. my programmig knowladge
 2. my experiences with internaional clints 
 3. about clints project clearity 
+
+
+ADDITIONAL INFO ABOUT CARD SECTION 
+3. make sure to make documentation 
+4. use eslint and prettier 
+5. commit often 
