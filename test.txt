@@ -1,3 +1,11 @@
 In this class we learn about branching , mergening  and pull request for accepting the change , that change make in another branch ,
 
 with pull request merge  another branch change with main branch 
+
+
+make a card section for show all the knowladge what i can do 
+In card section keep 
+
+1. my programmig knowladge
+2. my experiences with internaional clints 
+3. about clints project clearity 
