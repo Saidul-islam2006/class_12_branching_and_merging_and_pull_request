@@ -1,0 +1,3 @@
+In this class we learn about branching , mergening  and pull request for accepting the change , that change make in another branch ,
+
+with pull request merge  another branch change with main branch 
