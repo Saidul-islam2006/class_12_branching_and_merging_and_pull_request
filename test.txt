@@ -15,3 +15,9 @@ ADDITIONAL INFO ABOUT CARD SECTION
 3. make sure to make documentation 
 4. use eslint and prettier 
 5. commit often 
+
+
+
+ Add fotter information 
+ 1. use some user important links on icons 
+ 
